@@ -1,0 +1,6 @@
+@Module9_StudentApiLogging_HostAddress = http://localhost:5093
+
+GET {{Module9_StudentApiLogging_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
